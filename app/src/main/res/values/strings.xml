@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Zuby</string>
+    <string name="app_wordmark">ZUBY</string>
+    <string name="accessibility_service_label">Zuby Screen Operator</string>
+    <string name="accessibility_service_description">Lets Zuby read visible text on your screen, tap buttons, type messages, scroll, and run navigation actions only when you ask by voice or text. Screen content stays on your device unless you request cloud reasoning.</string>
+    <string name="notification_listener_label">Zuby Friend Replies</string>
+    <string name="wake_word_channel_name">Zuby Hands-Free Listening</string>
+    <string name="wake_word_channel_desc">Shows when Zuby is actively listening for your custom wake word.</string>
+    <string name="wake_word_notif_title">Zuby is listening for wake words</string>
+    <string name="wake_word_notif_stop">Stop</string>
+</resources>

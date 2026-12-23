@@ -1,0 +1,6 @@
+{
+  "name": "Zuby",
+  "description": "Voice AI mobile agent that operates your phone hands-free, writes code, and replies to friends using Gemini, Hugging Face, and offline local processing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
